@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кружки и секции - МБОУ "Магистральная СОШ"</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-top">
+                <a href="index.html">
+                    <div class="logo-section">
+                        <img src="img/logo.jpg" alt="Логотип школы" class="logo">
+                        <div class="school-info">
+                            <p class="school-type"></p>
+                            <h1 class="school-name">МБОУ "Магистральная СОШ"</h1>
+                            <p class="school-location">п. Магистральный, Омская область</p>
+                </a>
+            </div>
+        </div>
+
+        <div class="contact-accessibility">
+            <div class="contact-info">
+                <p class="contact-label">Позвоните нам:</p>
+                <p class="contact-phone">+7 (495) 702-32-39</p>
+            </div>
+            <button id="accessibility-toggle" class="accessibility-btn">
+                <i class="fas fa-eye"></i>
+            </button>
+            <button id="mobile-menu-toggle" class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        </div>
+
+        <div id="accessibility-panel" class="accessibility-panel hidden">
+            <div class="accessibility-controls">
+                <div class="control-group">
+                    <label>Размер текста</label>
+                    <input type="range" id="font-size-slider" min="0.8" max="1.5" step="0.1" value="1">
+                </div>
+                <div class="control-group">
+                    <label>Интервал строк</label>
+                    <input type="range" id="line-spacing-slider" min="1" max="2" step="0.1" value="1.5">
+                </div>
+                <div class="control-group">
+                    <label>
+                        <input type="checkbox" id="high-contrast-toggle"> Высокий контраст
+                    </label>
+                </div>
+                <div class="control-group">
+                    <label>
+                        <input type="checkbox" id="invert-colors-toggle"> Инвертировать цвета
+                    </label>
+                </div>
+            </div>
+        </div>
+
+        <!-- Desktop Navigation -->
+        <nav class="desktop-nav">
+            <div class="nav-items">
+                <div class="nav-item">
+                    <div class="nav-link">
+                        <div class="nav-icon orange">
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <span class="nav-text">О НАС</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="dropdown-menu">
+                        <a href="about.html">О школе</a>
+                        <a href="admin.html">Администрация</a>
+                        <a href="teachers.html">Педагогический состав</a>
+                        <a href="profpage.html">Профильные направления</a>
+                        <a href="ourclass.html">Наши классы</a>
+                        <a href="achivments.html">Достижения и победы</a>
+                    </div>
+                </div>
+
+                <div class="nav-item">
+                    <div class="nav-link">
+                        <div class="nav-icon green">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <span class="nav-text">РОДИТЕЛЯМ</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="dropdown-menu">
+                        <a href="rules.html">Правила приема, перевода, отчисления</a>
+                        <a href="books.html">Обеспечение учащегося учебниками</a>
+                        <a href="disabilities.html">Детям с ограниченными возможностями здоровья</a>
+                        <a href="materials.html">Все материалы</a>
+                        <a href="newsmin.html">Новости Минпросвещения России</a>
+                        <a href="events.html">Мероприятия</a>
+                        <a href="news.html">Новости</a>
+                        <a href="weekend.html">Каникулы</a>
+                        <a href="hobbies.html">Секции и кружки</a>
+                    </div>
+                </div>
+
+                <div class="nav-item">
+                    <div class="nav-link">
+                        <div class="nav-icon blue">
+                            <i class="fas fa-book-open"></i>
+                        </div>
+                        <span class="nav-text">УЧАЩИМСЯ</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="dropdown-menu">
+                        <a href="schedule.html">Расписание, учебные периоды, каникулы</a>
+                        <a href="govermentexam.html">Государственная итоговая аттестация</a>
+                        <a href="olimp.html">Олимпиады, конкурсы и конференции</a>
+                        <a href="library.html">Библиотека</a>
+                        <a href="council.html">Совет учащихся</a>
+                    </div>
+                </div>
+
+                <div class="nav-item">
+                    <div class="nav-link">
+                        <div class="nav-icon red">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <span class="nav-text">ПЕДАГОГАМ</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="dropdown-menu">
+                        <a href="methodwork.html">Методическая работа</a>
+                        <a href="programwork.html">Рабочие программы</a>
+                        <a href="profwork.html">Профориентационная работа</a>
+                        <a href="edquality.html">Система оценки качества образования</a>
+                        <a href="certifstaff.html">Аттестация педагогических работников</a>
+                    </div>
+                </div>
+
+                <div class="nav-item">
+                    <div class="nav-link">
+                        <div class="nav-icon purple">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <span class="nav-text">ДОП. ОБРАЗОВАНИЕ</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="dropdown-menu">
+                        <a href="services.html">Услуги и сервисы</a>
+                        <a href="highpoint.html">Центр "Точка роста"</a>
+                        <a href="clubs.html">Кружки и секции</a>
+                        <a href="addclass.html">Дополнительные занятия</a>
+                    </div>
+                </div>
+
+                <div class="nav-item">
+                    <div class="nav-link">
+                        <div class="nav-icon pink">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <span class="nav-text">ПРОЕКТЫ</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="dropdown-menu">
+                        <a href="nacproject.html">Национальные проекты</a>
+                        <a href="events.html">Проекты школы</a>
+                        <a href="partnerships.html">Партнерства</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Mobile Navigation Grid -->
+        <nav id="mobile-nav" class="mobile-nav hidden">
+            <div class="mobile-nav-grid">
+                <button class="mobile-nav-btn orange" data-menu-id="about" data-title="О НАС">
+                    <i class="fas fa-home"></i>
+                    <span>О НАС</span>
+                </button>
+                <button class="mobile-nav-btn green" data-menu-id="parents" data-title="РОДИТЕЛЯМ">
+                    <i class="fas fa-users"></i>
+                    <span>РОДИТЕЛЯМ</span>
+                </button>
+                <button class="mobile-nav-btn blue" data-menu-id="students" data-title="УЧАЩИМСЯ">
+                    <i class="fas fa-book-open"></i>
+                    <span>УЧАЩИМСЯ</span>
+                </button>
+                <button class="mobile-nav-btn red" data-menu-id="teachers" data-title="ПЕДАГОГАМ">
+                    <i class="fas fa-award"></i>
+                    <span>ПЕДАГОГАМ</span>
+                </button>
+                <button class="mobile-nav-btn purple" data-menu-id="education" data-title="ДОП. ОБРАЗОВАНИЕ">
+                    <i class="fas fa-briefcase"></i>
+                    <span>ДОП. ОБРАЗОВАНИЕ</span>
+                </button>
+                <button class="mobile-nav-btn pink" data-menu-id="projects" data-title="ПРОЕКТЫ">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span>ПРОЕКТЫ</span>
+                </button>
+            </div>
+        </nav>
+
+        <!-- Mobile Menu Panel (appears at bottom) -->
+        <div id="mobile-menu-panel" class="mobile-menu-panel hidden">
+            <div class="mobile-menu-overlay"></div>
+            <div class="mobile-menu-content">
+                <div class="mobile-menu-header">
+                    <h3 id="mobile-menu-title">Меню</h3>
+                    <button id="mobile-menu-close" class="mobile-menu-close-btn">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <div id="mobile-menu-list" class="mobile-menu-list"></div>
+            </div>
+        </div>
+        </div>
+    </header>
+
+    <main class="page-content">
+        <div class="container">
+            <h1 class="page-title">Секции и кружки</h1>
+            <p class="page-subtitle">Раскройте таланты вашего ребенка в наших современных студиях</p>
+
+            <div class="clubs-grid">
+                <!-- Club 1: Basketball -->
+                <div class="club-card">
+                    <div class="club-bg" style="background-image: url('img/basket.jpg');">
+                    </div>
+                    <span class="club-badge badge-sport">Спорт</span>
+                    <div class="club-overlay">
+                        <div class="club-content">
+                            <h2 class="club-title">Баскетбол</h2>
+                            <div class="club-meta">
+                                <span><i class="fas fa-calendar-alt"></i> Пн, Ср, Пт</span>
+                                <span><i class="fas fa-user-graduate"></i> 5-11 классы</span>
+                            </div>
+                            <div class="club-details-hover">
+                                <p class="club-teacher">Тренер: Иванов А.С.</p>
+                                <a href="#" class="club-btn">Записаться</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Club 2: Robotics -->
+                <div class="club-card">
+                    <div class="club-bg" style="background-image: url('img/robot.jpg');">
+                    </div>
+                    <span class="club-badge badge-tech">Технологии</span>
+                    <div class="club-overlay">
+                        <div class="club-content">
+                            <h2 class="club-title">Робототехника</h2>
+                            <div class="club-meta">
+                                <span><i class="fas fa-calendar-alt"></i> Вт, Чт</span>
+                                <span><i class="fas fa-microchip"></i> 3-11 классы</span>
+                            </div>
+                            <div class="club-details-hover">
+                                <p class="club-teacher">Педагог: Васильев С.Н.</p>
+                                <a href="#" class="club-btn">Записаться</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Club 3: Art Studio -->
+                <div class="club-card">
+                    <div class="club-bg" style="background-image: url('img/izo.jpg');">
+                    </div>
+                    <span class="club-badge badge-art">Творчество</span>
+                    <div class="club-overlay">
+                        <div class="club-content">
+                            <h2 class="club-title">ИЗО-студия "Палитра"</h2>
+                            <div class="club-meta">
+                                <span><i class="fas fa-calendar-alt"></i> Сб</span>
+                                <span><i class="fas fa-paint-brush"></i> 1-7 классы</span>
+                            </div>
+                            <div class="club-details-hover">
+                                <p class="club-teacher">Педагог: Морозова О.П.</p>
+                                <a href="#" class="club-btn">Записаться</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Club 4: Volleyball -->
+                <div class="club-card">
+                    <div class="club-bg" style="background-image: url('img/voley.jpg');">
+                    </div>
+                    <span class="club-badge badge-sport">Спорт</span>
+                    <div class="club-overlay">
+                        <div class="club-content">
+                            <h2 class="club-title">Волейбол</h2>
+                            <div class="club-meta">
+                                <span><i class="fas fa-calendar-alt"></i> Вт, Чт, Сб</span>
+                                <span><i class="fas fa-volleyball-ball"></i> 6-11 классы</span>
+                            </div>
+                            <div class="club-details-hover">
+                                <p class="club-teacher">Тренер: Петрова Е.Н.</p>
+                                <a href="#" class="club-btn">Записаться</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Club 5: Chess -->
+                <div class="club-card">
+                    <div class="club-bg" style="background-image: url('img/chess.jpeg');">
+                    </div>
+                    <span class="club-badge badge-new">Новое!</span>
+                    <div class="club-overlay">
+                        <div class="club-content">
+                            <h2 class="club-title">Шахматный клуб</h2>
+                            <div class="club-meta">
+                                <span><i class="fas fa-calendar-alt"></i> Пн, Пт</span>
+                                <span><i class="fas fa-chess"></i> Все классы</span>
+                            </div>
+                            <div class="club-details-hover">
+                                <p class="club-teacher">Тренер: Карпов А.А.</p>
+                                <a href="#" class="club-btn">Записаться</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Club 6: Kickboxing -->
+                <div class="club-card">
+                    <div class="club-bg" style="background-image: url('img/kick.jpeg');">
+                    </div>
+                    <span class="club-badge badge-sport">Спорт</span>
+                    <div class="club-overlay">
+                        <div class="club-content">
+                            <h2 class="club-title">Кикбоксинг</h2>
+                            <div class="club-meta">
+                                <span><i class="fas fa-calendar-alt"></i> Вт, Чт</span>
+                                <span><i class="fas fa-fist-raised"></i> 5-11 классы</span>
+                            </div>
+                            <div class="club-details-hover">
+                                <p class="club-teacher">Тренер: Смирнов В.П.</p>
+                                <a href="#" class="club-btn">Записаться</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-copyright">
+                <p>© 2026 МБОУ "Магистральная СОШ". Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
